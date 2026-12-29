@@ -21,3 +21,5 @@ Also available in [Bengali](bengali.png) and [Marathi](marathi.png).
 ## Tech
 HTML, CSS, JavaScript (no framework), Web Speech API, `fetch()`.
 Bengali and Marathi voice: a small FastAPI server (`tts_server.py`) using edge-tts, with a gTTS fallback and a
+**Live demo (sample data):**
+https://vicky18roy.github.io/drug-safety-frontend/
